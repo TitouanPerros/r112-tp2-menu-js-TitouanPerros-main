@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu JS</title>
+  <!-- Déclaration de la feuille de style -->
+  <link rel="stylesheet" href="/r112-tp2-menu-js-TitouanPerros-main/src/css/components/menu.css" />
+  <script type="module" src="/src/js/script.js"></script>
+</head>
+
+<body>
+  <!-- En-tête de la page -->
+  <header class="header container">
+
+    <div class="header__end">
+      <div class="langues">
+        <a href="/r112-tp2-menu-js-TitouanPerros-main/en/indexen.html">English</a>
+        <a href="/r112-tp2-menu-js-TitouanPerros-main/fr/indexfr.html">Français</a>
+        </div>
+
+      <button class="header__menu-btn menu-btn" aria-label="menu" aria-expanded="true" aria-controls="mainNav">
+        🍔
+      </button>
+
+      <!-- Menu principal -->
+      <nav class="header__menu menu" id="mainNav" aria-hidden="false">
+        <ul class="menu__list list-unstyled">
+          <li class="menu__item">
+            <a class="menu__link" href="#">Item de menu un</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Item de menu deux</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Item de menu trois</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#">Item de menu quatre</a>
+          </li>
+        </ul>
+      </nav>
+      <!-- Fin du menu principal -->
+    </div>
+  </header>
+  <!-- Contenu principal de la page -->
+  <main>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et est adipisci repellat aliquid, sit commodi facere
+      similique quidem iste sunt accusamus accusantium ab unde dolore quaerat voluptatibus error voluptatem molestiae?
+    </p>
+  </main>
+  <!-- Fin du contenu principal -->
+
+
+</body>
+<nav>
+  <h4>menu</h4>
+  <ul>
+    <li><a href= "cats/index2.html">The cats</a>
+    <ul>
+      <li><a href="cats/chat-1.html">cat 1 </a></li>
+      <li><a href="cats/chat-2.html">cat 2</a></li>
+    </ul>
+  </li>
+  <li><a href="../dogs/index3.html">The dogs</a></li>
+    <ul>
+      <li><a href="dogs/chien-1.html">dog 1 </a></li>
+      <li><a href="dogs/chien-2.html">dog 2</a></li>
+    </ul>
+  </li>
+  </ul>
+</nav>
+</html>
